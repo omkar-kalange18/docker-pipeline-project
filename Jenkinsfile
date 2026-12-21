@@ -1,4 +1,3 @@
-cat << 'EOF' > Jenkinsfile
 pipeline {
     agent any
     environment {
@@ -60,5 +59,3 @@ pipeline {
         }
     }
 }
-EOF
-
